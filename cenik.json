@@ -643,6 +643,12 @@
     "note": "",
     "items": [
       {
+        "name": "Dárkový poukaz 500",
+        "price": 500,
+        "note": "",
+        "keywords": []
+      },
+      {
         "name": "Dárkový poukaz 2 000",
         "price": 2000,
         "note": "",
