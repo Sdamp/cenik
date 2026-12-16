@@ -671,6 +671,12 @@
         "price": 2500,
         "note": "",
         "keywords": []
+      },
+      {
+        "name": "Dárkový poukaz 5 000",
+        "price": 5000,
+        "note": "",
+        "keywords": []
       }
     ]
   },
