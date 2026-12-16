@@ -639,6 +639,18 @@
     ]
   },
   {
+    "name": "Poukazy",
+    "note": "",
+    "items": [
+      {
+        "name": "Dárkový poukaz",
+        "price": 2500,
+        "note": "",
+        "keywords": []
+      }
+    ]
+  },
+  {
     "name": "Zobrazovací vyšetření",
     "note": "",
     "items": [
